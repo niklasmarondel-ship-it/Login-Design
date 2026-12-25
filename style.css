@@ -1,0 +1,32 @@
+* {
+  font-family: sans-serif;
+}
+
+.body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(100deg,
+  rgb(255, 5, 47),
+  rgb(195, 0, 255));
+}
+
+.divfromlogin {
+  min-height: 100vh;
+  display: flex;
+  
+flex-direction: column;
+  
+  justify-content: center;
+  align-items: center;
+}
+
+.h1Login {
+
+}
+.name{
+position:absolute;
+margin: 0;
+top: 46.2%;
+left: 39%;
+font-size:10px;
+}
